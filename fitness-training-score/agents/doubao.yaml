@@ -1,0 +1,7 @@
+interface:
+  display_name: "训练打分"
+  short_description: "按课表和健康数据完成训练复盘打分"
+  default_prompt: "使用 $fitness-training-score 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

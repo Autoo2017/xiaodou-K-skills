@@ -1,0 +1,7 @@
+interface:
+  display_name: "记忆做梦"
+  short_description: "每晚复盘聊天记录和记忆，整理 SOUL、Skill、笔记与索引"
+  default_prompt: "使用 $memory-dreaming 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true

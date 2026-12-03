@@ -1,0 +1,7 @@
+interface:
+  display_name: "训练文件邮件"
+  short_description: "生成下周 Workout 文件并邮件发送"
+  default_prompt: "使用 $workout-file-mailer 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
