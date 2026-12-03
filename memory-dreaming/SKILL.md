@@ -54,7 +54,7 @@ last_used: YYYY-MM-DD
 4. 判断内容应进 SOUL、Skill 还是备忘。
 5. 更新 memory-index.md：一主题一行，记录路径、类型、最后更新时间、是否高频；细节下沉 notes。
 6. 检查 Skill 调用记录：15 天未调用进遗忘清单；清单内再 7 天未调用，清除前判断是否为长期稳定流程、是否被定时任务、SOUL 或备忘引用。任务型 Skill 可清；稳定流程 Skill 只归档不删。
-7. Skill 有变更时，先把变更提交到 GitHub 仓库 `xiaodou-K-skills` 的 `dream` 分支；不要夜间直接合并 `main`。早间汇报完成后，再把 `dream` 合并回 `main`。仓库默认排除个人备忘、notes 和 SOUL 私人偏好。
+7. Skill 有变更时，先把变更提交到 GitHub 仓库 `xiaodou-K-skills` 的 `dream` 分支；不要夜间直接合并 `main`。早间汇报完成后，再把 `dream` 合并回 `main`。仓库只放 Skill 文件；个人备忘、notes 和 SOUL 私人偏好留在本地，不传仓库。
 
 ## 输出
 
