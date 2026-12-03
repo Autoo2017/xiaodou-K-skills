@@ -83,7 +83,10 @@ last_used: YYYY-MM-DD
 
 ## GitHub 分支规则
 
-Skill 有变更时，先把变更提交到 GitHub 仓库 `xiaodou-K-skills` 的 `dream` 分支；不要夜间直接合并 `main`。早间汇报完成后，再把 `dream` 合并回 `main`。仓库只放 Skill 文件；个人备忘、notes 和 SOUL 私人偏好留在本地，不传仓库。
+- Skill 变更：提交到 `xiaodou-K-skills` 的 `dream` 分支。
+- 本地记忆备份变更：提交到 `xiaodou-K-memory` 的 `dream` 分支。
+- 两个仓库都不要夜间直接合并 `main`；早间汇报完成并确认后，再把 `dream` 合并回 `main`。
+- Skill 仓库只放 Skill 文件；记忆备份仓放 SOUL、notes、索引和健身备忘。
 
 ## 输出
 
